@@ -1,0 +1,129 @@
+{
+  "hero": {
+    "pillText": "AI Leadership Layer",
+    "heading": "AI Leadership Layer That Automates",
+    "gradientHeading": "Alignment, Accountability & Execution",
+    "description": "Efforti's AI Leadership Layer replaces manual follow-ups, scattered reporting, and supervision-heavy workflows with automated, intelligent leadership orchestration. Built as AI for managers--not monitoring software--it gives leaders structured clarity without constant oversight.",
+    "ctaText": "Book Demo",
+    "ctaRoute": "/contact/book-demo",
+    "rightImage": "/images/features/features-hero/aileadershiplayer.jpg"
+  },
+  "features": {
+    "items": [
+      {
+        "title": "Check-In Agents",
+        "image": "/images/features/ai-leadership-layer/checkinagent.jpg",
+        "description": "Autonomous AI follow-ups for strategic and operational workflows",
+        "route": "/features/ai-leadership-layer/checkin-agents"
+      },
+      {
+        "title": "Conversation-Based Check-Ins",
+        "image": "/images/features/ai-leadership-layer/conversationbasedcheckins.jpg",
+        "description": "Contextual prompts delivered directly across real work channels",
+        "route": "/features/ai-leadership-layer/conversation-based"
+      },
+      {
+        "title": "Smart Follow-Ups",
+        "image": "/images/features/ai-leadership-layer/smartfollowups.jpg",
+        "description": "AI detects drift, delays, confusion, and missing ownership",
+        "route": "/features/ai-leadership-layer/smart-followups"
+      },
+      {
+        "title": "Response Review",
+        "image": "/images/features/ai-leadership-layer/responsereviews.jpg",
+        "description": "Converts unstructured replies into structured insights",
+        "route": "/features/ai-leadership-layer/response-review"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How the Leadership Layer Powers",
+    "gradientHeading": "Intelligent Execution",
+    "description": "Built to support ambitious founders, agile teams, and visionary entrepreneurs. We turn ideas into strategic, user-first digital products.",
+    "steps": [
+      {
+        "title": "Detect Needs",
+        "description": "Efforti identifies missing updates, slow responses, misaligned priorities, and unseen blockers.",
+        "icon": "/svg/steps/capture.svg"
+      },
+      {
+        "title": "Initiate Smart Check-Ins",
+        "description": "AI sends contextual prompts to the right people at the right time--without leader intervention.",
+        "icon": "/svg/steps/interpret.svg"
+      },
+      {
+        "title": "Collect & Understand Responses",
+        "description": "Efforti captures replies automatically across communication channels.",
+        "icon": "/svg/steps/responses.svg"
+      },
+      {
+        "title": "Convert to Structured Insights",
+        "description": "AI organizes responses into blockers, risks, ownership, and alignment signals.",
+        "icon": "/svg/steps/predict.svg"
+      },
+      {
+        "title": "Recommend Action",
+        "description": "Efforti suggests reallocations, follow-ups, and alignment resets to keep work on track.",
+        "icon": "/svg/steps/recommend.svg"
+      }
+    ]
+  },
+  "useCases": {
+    "heading": "Designed for Leaders Who Need Clarity",
+    "gradientHeading": " Without Micromanagement",
+    "description": "Efforti becomes an always-on assistant across strategy, operations, delivery, and people management.",
+    "people": [
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "CEO / Founder",
+        "desc": "Gain execution clarity without operational drag. See early signals without micromanaging. Maintain predictive alignment across teams."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Jordan Rivera",
+        "position": "Senior Manager / HOD",
+        "desc": "Use AI for managers that removes repetitive check-ins, sharpens prioritization, and improves reporting consistency."
+      },
+      {
+        "image": "/images/peoplevector/female.png",
+        "name": "Taylor Chen",
+        "position": "Project Manager / Delivery Lead",
+        "desc": "Automate follow-ups across sprints and milestones. Track blockers and ownership without manual updates."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Mike Chen",
+        "position": "Operations Lead / PMO",
+        "desc": "Automate recurring check-ins and compliance workflows. Enable scale-ready coordination without supervision-heavy processes."
+      }
+    ]
+  },
+  "dashboard": {
+    "heading": "A Leadership Function That Runs",
+    "gradientHeading": "Automatically",
+    "description": "Efforti eliminates supervision overhead and replaces it with proactive, intelligent alignment.",
+    "statPointers": [
+      {
+        "delay": 0.3,
+        "text": "Reduction in time leaders spend chasing updates",
+        "value": 30
+      },
+      {
+        "delay": 0.3,
+        "text": "Drop in missed or delayed updates",
+        "value": 25
+      },
+      {
+        "delay": 0.3,
+        "text": "Faster execution cycles",
+        "value": 40
+      },
+      {
+        "delay": 0.3,
+        "text": "Stronger alignment across teams",
+        "value": 20
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "hero": {
+    "pillText": "KnowledgeHub",
+    "heading": "The Intelligent Knowledge Hub That Keeps Your",
+    "gradientHeading": "Organization Aligned",
+    "description": "Efforti's KnowledgeHub centralizes documents, insights, updates, and institutional knowledge into a unified intelligence layer. It goes beyond traditional knowledge management or basic document repositories--acting as an AI-powered knowledge engine built for leadership execution.",
+    "ctaText": "Book Demo",
+    "ctaRoute": "/contact/book-demo",
+    "rightImage": "/images/features/features-hero/knowledgehub.jpg"
+  },
+  "features": {
+    "items": [
+      {
+        "title": "Document Inventory",
+        "image": "/images/features/knowledgehub/documentsinventory.jpg",
+        "description": "Centralized, AI-curated knowledge indexing",
+        "route": "/features/knowledgehub/document-uploads"
+      },
+      {
+        "title": "Auto Extraction",
+        "image": "/images/features/knowledgehub/autoextraction.jpg",
+        "description": "Extracts insights, risks, owners, and decisions automatically",
+        "route": "/features/knowledgehub/auto-extraction"
+      },
+      {
+        "title": "Continuous Refresh",
+        "image": "/images/features/knowledgehub/knowledgerefresh.jpg",
+        "description": "Keeps documents and insights permanently up to date",
+        "route": "/features/knowledgehub/continuous-refresh"
+      },
+      {
+        "title": "Onboarding Automation",
+        "image": "/images/features/knowledgehub/onboardingautomation.jpg",
+        "description": "Creates personalized knowledge sets for new joiners",
+        "route": "/features/knowledgehub/onboarding-process"
+      },
+      {
+        "title": "Docs Sync",
+        "image": "/images/features/knowledgehub/docsync.jpg",
+        "description": "Syncs metadata and meaning across tools and channels",
+        "route": "/features/knowledgehub/work-docs-sync"
+      },
+      {
+        "title": "Communication Sync",
+        "image": "/images/features/knowledgehub/communicationsync.jpg",
+        "description": "Converts conversations into structured knowledge",
+        "route": "/features/knowledgehub/communication-sync"
+      },
+      {
+        "title": "Project & Goal Inputs",
+        "image": "/images/features/knowledgehub/goalinputs.jpg",
+        "description": "Links knowledge directly to execution workflows",
+        "route": "/features/knowledgehub/project-goal-inputs"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How KnowledgeHub Creates a Zero-Gap",
+    "gradientHeading": "Information Environment",
+    "description": "Built to support ambitious founders, agile teams, and visionary entrepreneurs. We turn ideas into strategic, user-first digital products.",
+    "steps": [
+      {
+        "title": "Capture Everything",
+        "description": "Efforti reads documents, chats, emails, tasks, and notes.",
+        "icon": "/svg/steps/capture.svg"
+      },
+      {
+        "title": "Understand & Interpret",
+        "description": "AI extracts decisions, blockers, next steps, and ownership details.",
+        "icon": "/svg/steps/interpret.svg"
+      },
+      {
+        "title": "Organize Automatically",
+        "description": "Knowledge is indexed by project, owner, theme, and relevance.",
+        "icon": "/svg/steps/organize.svg"
+      },
+      {
+        "title": "Refresh Continuously",
+        "description": "Information updates dynamically as work progresses.",
+        "icon": "/svg/steps/refresh.svg"
+      },
+      {
+        "title": "Power Leadership Insights",
+        "description": "Structured knowledge flows directly into dashboards, summaries, and intelligence layers.",
+        "icon": "/svg/steps/leadership.svg"
+      }
+    ]
+  },
+  "useCases": {
+    "heading": "The Knowledge Infrastructure Behind",
+    "gradientHeading": " High-Performing Teams",
+    "description": "KnowledgeHub delivers consistent clarity across roles, functions, and workflows.",
+    "people": [
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "CEO / Founder",
+        "desc": "Access one reliable source of truth with zero dependence on tribal knowledge."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Jordan Rivera",
+        "position": "Senior Manager / HOD",
+        "desc": "Keep team knowledge structured and searchable, reducing repetitive queries."
+      },
+      {
+        "image": "/images/peoplevector/female.png",
+        "name": "Taylor Chen",
+        "position": "Project Manager / Delivery Lead",
+        "desc": "Use automatically updated documentation throughout sprints and planning cycles."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Mike Chen",
+        "position": "Operations Lead / PMO",
+        "desc": "Maintain clean knowledge lineage for audits, compliance, and operational excellence."
+      },
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "Team Members",
+        "desc": "Receive personalized onboarding knowledge packs for faster ramp-up."
+      }
+    ]
+  },
+  "dashboard": {
+    "heading": "Zero Silos. Zero Blindspots. Zero ",
+    "gradientHeading": "Information Loss.",
+    "description": "Efforti ensures information flows cleanly across teams and leadership.",
+    "statPointers": [
+      {
+        "delay": 0.3,
+        "text": "Reduction in leadership questions",
+        "value": 60
+      },
+      {
+        "delay": 0.3,
+        "text": "Reduction in repetitive knowledge queries",
+        "value": 50
+      },
+      {
+        "delay": 0.3,
+        "text": "Lower documentation overhead",
+        "value": 40
+      },
+      {
+        "delay": 0.3,
+        "text": "More usable, leader-ready knowledge",
+        "value": 2,
+        "suffix": "x"
+      }
+    ]
+  }
+}

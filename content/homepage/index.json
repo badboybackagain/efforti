@@ -1,0 +1,339 @@
+{
+  "hero": {
+    "heading": "Lead with Clarity.",
+    "headingEmphasis": "Intelligence.",
+    "description": "Efforti is the AI leadership assistant that transforms hidden effort into real-time clarity, enabling leaders to align teams, anticipate risks, and orchestrate execution at speed.",
+    "primaryCta": {
+      "label": "Start Free Trial",
+      "href": "/contact/book-demo"
+    },
+    "secondaryCta": {
+      "label": "Watch Demo"
+    },
+    "video": {
+      "title": "Efforti AI Video",
+      "url": "https://www.youtube.com/embed/HWdg33EGqro?rel=0&autoplay=1"
+    },
+    "images": {
+      "desktop": "/images/home-dashboard-black.jpg",
+      "mobile": "/images/home-dashboard-black-mobile.jpg"
+    },
+    "introText": "Efforti is the AI leadership assistant that transforms hidden effort into real-time clarity, enabling leaders to align teams, anticipate risks, and orchestrate execution at speed."
+  },
+  "featureHighlights": {
+    "badge": "Leadership",
+    "heading": "Leadership Clarity Without",
+    "headingEmphasis": "Micromanagement",
+    "items": [
+      "A clear view of everything that matters",
+      "Predictive signals that surface risks before they slow you down.",
+      "Automatic alignment across people, timelines, and priorities."
+    ],
+    "stats": [
+      {
+        "text": "Time Saved For Managers",
+        "value": 30,
+        "suffix": "+"
+      },
+      {
+        "text": "Fewer Delays",
+        "value": 25,
+        "suffix": "+"
+      },
+      {
+        "text": "Faster Delivery Cycles",
+        "value": 40,
+        "suffix": "+"
+      },
+      {
+        "text": "Stronger Alignment",
+        "value": 20,
+        "suffix": "+"
+      }
+    ]
+  },
+  "pillars": {
+    "badge": "The Pillars",
+    "heading": "The Four Pillars of Effort",
+    "headingEmphasis": "Intelligence",
+    "description": "Leadership-level clarity powered by AI—built around visibility, smart reallocation, automation, and orchestration that keeps every effort on track.",
+    "cta": {
+      "label": "Explore how efforti works",
+      "href": "/how-efforti-works"
+    },
+    "items": [
+      {
+        "title": "Visibility",
+        "description": "See workloads, blockers, priorities, and timelines in real time.",
+        "image": "/images/pillars/Visibility.svg",
+        "tone": "light"
+      },
+      {
+        "title": "Reallocation",
+        "description": "Shift effort to the highest-impact areas with AI-driven suggestions.",
+        "image": "/images/pillars/Reallocation.svg",
+        "tone": "light"
+      },
+      {
+        "title": "Automation",
+        "description": "Let Efforti handle follow-ups, reminders, insights, and summaries automatically.",
+        "image": "/images/pillars/Automation.svg",
+        "tone": "dark"
+      },
+      {
+        "title": "Orchestration",
+        "description": "Align teams at a leadership level and remove friction from execution.",
+        "image": "/images/pillars/Orchestration.svg",
+        "tone": "light"
+      }
+    ]
+  },
+  "howDifferent": {
+    "badge": "Why Choose us",
+    "heading": "How Efforti is",
+    "headingEmphasis": "Different",
+    "image": "/images/how-efforti-different-3.png",
+    "items": [
+      "Positive enforceability: Efforti comes to users across channels, removing the need for manual logins or updates.",
+      "Strategic + Tactical: Combines higher-level alignment with task-level clarity.",
+      "Work + Personal Blend: Supports managing workload alongside personal productivity in one platform.",
+      "AI-powered foresight: Predicts risks and flags effort misalignment early for proactive leadership intervention."
+    ]
+  },
+  "services": {
+    "badge": "Our Features",
+    "heading": "Product",
+    "headingEmphasis": "Overview",
+    "description": "Built for leadership and organizational clarity, Efforti combines predictive AI, prescriptive guidance, and automated comms into a single platform.",
+    "cta": {
+      "label": "Download Product Overview PDF",
+      "href": "#"
+    },
+    "items": [
+      {
+        "title": "AI Dashboards",
+        "description": "Leadership dashboards that outperform standard project tools and clarity products.",
+        "image": "/images/features/AI Dashboards.jpg",
+        "href": "/features/ai-dashboard"
+      },
+      {
+        "title": "AI Leadership Layer",
+        "description": "Your intelligent execution partner; no chasing, no manual tracking.",
+        "image": "/images/features/AI Leadership Layer.jpg",
+        "href": "/features/ai-leadership-layer"
+      },
+      {
+        "title": "AI WorkEngine",
+        "description": "Understands your workflows and eliminates operational drag.",
+        "image": "/images/features/AI WorkEngine.jpg",
+        "href": "/features/ai-workengine"
+      },
+      {
+        "title": "ConversationHub",
+        "description": "Modern AI assistance for project management, planning, and decision-making.",
+        "image": "/images/features/Conversation hub.jpg",
+        "href": "/features/ai-conversationhub"
+      },
+      {
+        "title": "KnowledgeHub",
+        "description": "Continuously absorbs, syncs, and updates your institutional knowledge.",
+        "image": "/images/features/Knowledge hub.jpg",
+        "href": "/features/knowledgehub"
+      },
+      {
+        "title": "AccessControl",
+        "description": "Governance layer for structured visibility, secure access, and clean hierarchy.",
+        "image": "/images/features/AccessControl.jpg",
+        "href": "/features/accesscontrol"
+      }
+    ]
+  },
+  "about": {
+    "heading": "Designed for Every",
+    "headingEmphasis": "Leader.",
+    "description": "From boardroom foresight to on-ground execution - Efforti adapts to every leadership layer with clarity, automation, and intelligent action.",
+    "cta": {
+      "label": "Download Leadership Playbook",
+      "href": "#"
+    },
+    "leaders": [
+      {
+        "name": "Alexandra Pierce",
+        "position": "CEO",
+        "image": "/images/peoplevector/ceo.png",
+        "problem": "No real-time visibility, scattered communication, delayed escalations.",
+        "solution": "Executive clarity dashboard + predictive risk signals keep the boardroom ahead of issues."
+      },
+      {
+        "name": "Jordan Rivera",
+        "position": "Senior Manager",
+        "image": "/images/peoplevector/manager.png",
+        "problem": "Coordination overload, reporting fatigue, unclear ownership.",
+        "solution": "Automated follow-ups, alignment insights, and RCA intelligence keep teams synchronized without the grind."
+      },
+      {
+        "name": "Taylor Chen",
+        "position": "Project Manager",
+        "image": "/images/peoplevector/female.png",
+        "problem": "Tracking progress manually, cross-team blockers, inconsistent reporting.",
+        "solution": "Workflow automation, blocker radar, and structured project planning intelligence remove uncertainty day-to-day."
+      }
+    ]
+  },
+  "integrations": {
+    "heading": "Integrate with your",
+    "headingEmphasis": "favorite tools.",
+    "description": "Efforti integrates with your entire project management software ecosystem.",
+    "items": [
+      {
+        "name": "Slack",
+        "type": "Communication",
+        "image": "/images/integrate/slack.png",
+        "href": "/contact"
+      },
+      {
+        "name": "Notion",
+        "type": "Documentation App",
+        "image": "/images/integrate/notion.png",
+        "href": "/contact"
+      },
+      {
+        "name": "Microsoft 365",
+        "type": "Documentation",
+        "image": "/images/integrate/microsoft.png",
+        "href": "/contact"
+      },
+      {
+        "name": "Asana",
+        "type": "Team Management",
+        "image": "/images/integrate/asana.png",
+        "href": "/contact"
+      },
+      {
+        "name": "Microsoft Teams",
+        "type": "Communication",
+        "image": "/images/integrate/teams.png",
+        "href": "/contact"
+      },
+      {
+        "name": "Google",
+        "type": "Search Engine",
+        "image": "/images/integrate/google.png",
+        "href": "/contact"
+      }
+    ]
+  },
+  "pricing": {
+    "badge": "Our Pricing",
+    "heading": "Select the pricing plan that best",
+    "headingEmphasis": "suits your needs.",
+    "cta": {
+      "label": "Check Pricing & ROI Calculator",
+      "href": "#"
+    },
+    "plans": [
+      {
+        "name": "Starter",
+        "description": "For small teams adopting ai leadership.",
+        "price": "Contact Us",
+        "priceNote": "for custom estimate",
+        "ctaLabel": "Get started",
+        "ctaHref": "/contact/book-demo",
+        "features": [
+          "Core Leadership Dashboards (Daily Pulse, Effort Map, Blocker Radar)",
+          "Basic AI Automation (Smart Reminders, Summaries)",
+          "KnowledgeHub Lite (Docs Sync + Inventory)",
+          "Up to 15 users",
+          "Standard Support"
+        ]
+      },
+      {
+        "name": "Growth",
+        "description": "For scaling teams that need predictive control.",
+        "price": "Contact Us",
+        "priceNote": "for custom estimate",
+        "ctaLabel": "Get started",
+        "ctaHref": "/contact/book-demo",
+        "highlighted": true,
+        "features": [
+          "Full AI Dashboard Suite (Alignment Radar, CFO View, Value Tracker)",
+          "AI WorkEngine (Gap Analysis, Auto-Follow-Ups, Intelligent Nudges)",
+          "AI Leadership Layer (Check-In Agents, Response Review)",
+          "ConversationHub + Manager AI Assistant",
+          "Team-wide KnowledgeHub + Auto-Extraction",
+          "Up to 75 users",
+          "Priority Support"
+        ]
+      },
+      {
+        "name": "Enterprise",
+        "description": "For high-complexity organizations.",
+        "price": "Contact Us",
+        "priceNote": "for custom estimate",
+        "ctaLabel": "Get started",
+        "ctaHref": "/contact/book-demo",
+        "features": [
+          "AccessControl (Org Charts, Role Controls, Admin Console)",
+          "Premium AI Models",
+          "Custom Integrations (Jira, Slack, Teams, Google Workspace, etc.)",
+          "SSO + Advanced Security Controls",
+          "Dedicated Success Manager",
+          "Unlimited users",
+          "24/7 Support"
+        ]
+      }
+    ]
+  },
+  "resourceHub": {
+    "heading": "Our",
+    "headingEmphasis": "ResourceHub",
+    "description": "Explore leadership insights, frameworks, and action-oriented content.",
+    "items": [
+      {
+        "title": "Blogs",
+        "description": "Insights, tips, and product updates",
+        "image": "/images/navimages/blogs.jpg",
+        "href": "/resources?id=blogs"
+      },
+      {
+        "title": "Whitepapers",
+        "description": "In Depth Reports",
+        "image": "/images/navimages/whitepapers.jpg",
+        "href": "/resources?id=whitepapers"
+      },
+      {
+        "title": "News & Events",
+        "description": "Day to day news about Efforti",
+        "image": "/images/navimages/news-and-events.jpg",
+        "href": "/resources?id=news-%26-events"
+      },
+      {
+        "title": "Brochures",
+        "description": "Deeper research and technical briefs",
+        "image": "/images/navimages/brochure.jpg",
+        "href": "/resources?id=all"
+      }
+    ]
+  },
+  "playbookCta": {
+    "heading": "Download The Leadership Clarity Playbook",
+    "cta": {
+      "label": "Download now",
+      "href": "/contact/book-demo"
+    },
+    "images": [
+      {
+        "src": "/images/sb/playbook/4.jpg",
+        "alt": "Smiling person on phone"
+      },
+      {
+        "src": "/images/sb/playbook/5.jpg",
+        "alt": "Team collaborating"
+      },
+      {
+        "src": "/images/sb/playbook/6.jpg",
+        "alt": "Person using phone outdoors"
+      }
+    ]
+  }
+}

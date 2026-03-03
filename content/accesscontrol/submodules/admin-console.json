@@ -1,0 +1,136 @@
+{
+  "heroSection": {
+    "heading": "Efforti builds a clean, intelligent org structure that powers",
+    "gradientHeading": " visibility, ownership, and leadership alignment.",
+    "description": "Role Controls define what leaders, managers, and contributors can view, edit, approve, or oversee. Efforti uses intelligent role-based access to keep visibility clean, reduce noise, and strengthen organizational governance.",
+    "microDescription": "",
+    "centerImage": "/images/features/accesscontrol/Admin Console/Hero(1152 \u00d7 808 px).jpg",
+    "leftImage": "/images/features/accesscontrol/Admin Console/Hero(560 \u00d7 770 px)-01.jpg",
+    "rightImage": "/images/features/accesscontrol/Admin Console/Hero(560 \u00d7 770 px)-02.jpg",
+    "extremeLeftImage": "/images/features/accesscontrol/Admin Console/Hero(716 \u00d7 1056 px)-01.jpg",
+    "extremeRightImage": "/images/features/accesscontrol/Admin Console/Hero(716 \u00d7 1056 px)-02.jpg"
+  },
+  "problemSection": {
+    "heading": "Execution collapses when governance is messy, outdated, or scattered",
+    "gradientHeading": " across tools.",
+    "problemPointers": [
+      "Access and roles managed across multiple disconnected tools",
+      "Org structure changes not reflected quickly enough",
+      "Visibility inconsistencies causing misalignment",
+      "PMs and managers manually adjusting settings per user",
+      "New hires requiring manual permission setup",
+      "Leaders lacking a single source of truth for governance"
+    ]
+  },
+  "whoExperiences": [
+    {
+      "title": "Ops Team",
+      "description": "Ops teams maintaining structure and controls",
+      "image": "/images/persona/4.png"
+    },
+    {
+      "title": "CEOs",
+      "description": "Founders/CEOs expecting leadership-grade governance",
+      "image": "/images/persona/1.png"
+    },
+    {
+      "title": "Project Managers",
+      "description": "Managers struggling with inconsistent permissions",
+      "image": "/images/persona/3.png"
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Centralized Role & Access Management",
+      "desc": "Manage visibility, access zones, and permissions from one clean interface. Connected to: Role Controls Org Chart Setup Visibility layers Project & Goal Inputs",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/01.jpg",
+      "imageDark": "/images/operational-signal/01.jpg"
+    },
+    {
+      "title": "Organization Structure Oversight",
+      "desc": "View, manage, and restructure the organization instantly: Departments Sub-teams Manager hierarchies Ownership pathways",
+      "borderImage": "/images/ns-img-521.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-103%] md:-left-[79%] size-[800px] md:size-[1000px] -z-10 rotate-[255deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/02.jpg",
+      "imageDark": "/images/operational-signal/02.jpg"
+    },
+    {
+      "title": "Execution Governance Configuration",
+      "desc": "Admins configure: Escalation pathways Approval routes Communication access levels Leadership visibility zones",
+      "borderImage": "/images/ns-img-522.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-107%] md:-left-[88%] size-[800px] md:size-[1000px] -z-10 rotate-[240deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/03.jpg",
+      "imageDark": "/images/operational-signal/03.jpg"
+    },
+    {
+      "title": "Security & Compliance Controls",
+      "desc": "Efforti strengthens governance with: SOC2-inspired controls GDPR-ready processes Access logging Permission transparency",
+      "borderImage": "/images/ns-img-501.png",
+      "borderClass": "absolute pointer-events-none top-[-143%] md:-top-[117%] left-[-72%] md:-left-[37%] size-[1000px] -z-10 rotate-[245deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/04.jpg",
+      "imageDark": "/images/operational-signal/04.jpg"
+    },
+    {
+      "title": "Automated Sync Across the Platform",
+      "desc": "Any change updates instantly across: Dashboards Radars Check-in paths Visibility layers AccessControl modules Execution intelligence settings",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/05.jpg",
+      "imageDark": "/images/operational-signal/05.jpg"
+    }
+  ],
+  "howWorks": [
+    "Admin configures roles, access, and structure",
+    "Efforti maps all configurations to the execution layer",
+    "Visibility and permissions adjust automatically",
+    "Dashboards and radars update instantly",
+    "Governance stays consistent at scale"
+  ],
+  "outcomesPointers": [
+    {
+      "text": "A reliable, real-time view of organizational execution",
+      "delay": 0.4
+    },
+    {
+      "text": "Faster detection of blockers and drift",
+      "delay": 0.4
+    },
+    {
+      "text": "Alignment between leadership expectations and actual work",
+      "delay": 0.4
+    },
+    {
+      "text": "Fewer status meetings and manual check-ins",
+      "delay": 0.4
+    },
+    {
+      "text": "Higher predictability across timelines and deliverables",
+      "delay": 0.4
+    }
+  ],
+  "statPointers": [
+    {
+      "delay": 0.3,
+      "text": "Reduction in visibility conflicts",
+      "value": 70
+    },
+    {
+      "delay": 0.3,
+      "text": "Faster onboarding with structured role mapping",
+      "value": 50
+    },
+    {
+      "delay": 0.3,
+      "text": "Clean access hygiene across teams",
+      "value": 100
+    },
+    {
+      "delay": 0.3,
+      "text": "Better alignment of ownership and accountability",
+      "value": 2,
+      "suffix": "x"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "hero": {
+    "pillText": "AI ConversationHub",
+    "heading": "Smart AI Conversations That Turn Questions Into",
+    "gradientHeading": "Instant, Actionable Insights",
+    "description": "Efforti's ConversationHub transforms scattered updates, long threads, and hidden information into structured clarity. Built as a leadership-ready smart chat system, it acts as an operational AI virtual assistant--far beyond any ChatGPT alternative--designed specifically for execution.",
+    "ctaText": "Book Demo",
+    "ctaRoute": "/contact/book-demo",
+    "rightImage": "/images/features/features-hero/conversationhub.jpg"
+  },
+  "features": {
+    "items": [
+      {
+        "title": "AI Agent Builder",
+        "image": "/images/features/ai-conversationhub/ai-agent-builder.jpg",
+        "description": "Create role-specific assistants for operations, delivery, HR, and more",
+        "route": "/features/ai-conversationhub/agent-creation"
+      },
+      {
+        "title": "Chat-to-Insight",
+        "image": "/images/features/ai-conversationhub/chat-to-insight.jpg",
+        "description": "Ask questions -> receive instant summaries, blockers, and risks",
+        "route": "/features/ai-conversationhub/chat-to-insight"
+      },
+      {
+        "title": "Manager Chat",
+        "image": "/images/features/ai-conversationhub/manager-chat.jpg",
+        "description": "Translates conversations into decisions leaders can act on",
+        "route": "/features/ai-conversationhub/manager-chat"
+      },
+      {
+        "title": "AI Employee Assistant",
+        "image": "/images/features/ai-conversationhub/employee-assistant.jpg",
+        "description": "Helps team members find information, summarize work, and identify next steps",
+        "route": "/features/ai-conversationhub/employee-assistant"
+      },
+      {
+        "title": "Suggestion Feed",
+        "image": "/images/features/ai-conversationhub/suggestion-feed.jpg",
+        "description": "Surfaces recommended actions and alignment corrections",
+        "route": "/features/ai-conversationhub/suggestion-feed"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How ConversationHub Transforms Conversations Into",
+    "gradientHeading": "Execution Clarity",
+    "description": "Built to support ambitious founders, agile teams, and visionary entrepreneurs. We turn ideas into strategic, user-first digital products.",
+    "steps": [
+      {
+        "title": "Ask Anything",
+        "description": "Leaders ask questions across workstreams: \"Where are blockers?\" \"Who's overloaded?\" \"What slipped today?\"",
+        "icon": "/svg/steps/ask.svg"
+      },
+      {
+        "title": "AI Interprets Context",
+        "description": "Efforti reads work signals, discussions, tasks, and effort patterns.",
+        "icon": "/svg/steps/ai-technology.svg"
+      },
+      {
+        "title": "Generate Instant Output",
+        "description": "ConversationHub produces summaries, risks, ownership insights, and missing information.",
+        "icon": "/svg/steps/hard-work.svg"
+      },
+      {
+        "title": "Suggest Next Steps",
+        "description": "Efforti recommends reassignments, follow-ups, and alignment corrections.",
+        "icon": "/svg/steps/steps-carreer.svg"
+      },
+      {
+        "title": "Sync With Dashboards",
+        "description": "All insights sync into Efforti's intelligence system for continuous clarity.",
+        "icon": "/svg/steps/cloudsync.svg"
+      }
+    ]
+  },
+  "useCases": {
+    "heading": "A Smart AI Layer for Every",
+    "gradientHeading": " Leadership Need",
+    "description": "ConversationHub operates as a strategic conversational interface across leadership, operations, and execution.",
+    "people": [
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "CEO / Founder",
+        "desc": "Access clarity without meetings. See organizational risks instantly. Use leadership-ready smart chat that cuts through noise."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Jordan Rivera",
+        "position": "Senior Manager / HOD",
+        "desc": "Ask questions about performance, priorities, and workloads. Use it as a department-level AI virtual assistant."
+      },
+      {
+        "image": "/images/peoplevector/female.png",
+        "name": "Taylor Chen",
+        "position": "Project Manager / Delivery Lead",
+        "desc": "Get instant summaries for sprints, deliverables, and blockers. The execution-focused ChatGPT alternative built for teams."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Mike Chen",
+        "position": "Operations Lead / PMO",
+        "desc": "Ask workflow questions across teams. Auto-generated insights eliminate manual reporting cycles."
+      },
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "Team Members",
+        "desc": "Ask \"What's pending?\" or \"What's next?\" and get next steps, risks, and dependencies instantly."
+      }
+    ]
+  },
+  "dashboard": {
+    "heading": "Instant Answers. Predictive Insights.",
+    "gradientHeading": "Zero Noise.",
+    "description": "ConversationHub reduces meetings, answers hidden questions, and accelerates decisions.",
+    "statPointers": [
+      {
+        "delay": 0.3,
+        "text": "Reduction in leadership questions",
+        "value": 50
+      },
+      {
+        "delay": 0.3,
+        "text": "Faster decision cycles",
+        "value": 60
+      },
+      {
+        "delay": 0.3,
+        "text": "Reduction in communication noise",
+        "value": 35
+      },
+      {
+        "delay": 0.3,
+        "text": "Faster access to clarity",
+        "value": 2,
+        "suffix": "x"
+      }
+    ]
+  }
+}

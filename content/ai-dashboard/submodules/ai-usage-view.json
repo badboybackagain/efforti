@@ -1,0 +1,136 @@
+{
+  "heroSection": {
+    "heading": "See how your teams use AI -- and where it",
+    "gradientHeading": "accelerates execution.",
+    "description": "AI Usage gives leaders a clear view of how Efforti's AI capabilities are adopted across the organization. It highlights which teams leverage AI effectively, where usage lags, and how AI-driven insights impact productivity.",
+    "microDescription": "",
+    "centerImage": "/images/features/ai-dashboard/AI Usage View/Hero(1152 \u00d7 808 px).jpg",
+    "leftImage": "/images/features/ai-dashboard/AI Usage View/Hero(560 \u00d7 770 px)-01.jpg",
+    "rightImage": "/images/features/ai-dashboard/AI Usage View/Hero(560 \u00d7 770 px)-02.jpg",
+    "extremeLeftImage": "/images/features/ai-dashboard/AI Usage View/Hero(716 \u00d7 1056 px)-01.jpg",
+    "extremeRightImage": "/images/features/ai-dashboard/AI Usage View/Hero(716 \u00d7 1056 px)-02.jpg"
+  },
+  "problemSection": {
+    "heading": "Leaders invest in AI -- but don't know if teams are ",
+    "gradientHeading": "actually using it.",
+    "problemPointers": [
+      "No visibility into which teams consistently use AI",
+      "Difficult to measure AI's real impact on productivity",
+      "Some functions underutilize AI due to unclear value",
+      "Leadership cannot track whether AI improves execution",
+      "Uneven adoption creates uneven efficiency"
+    ]
+  },
+  "whoExperiences": [
+    {
+      "title": "CEOs",
+      "description": "CEOs needing ROI clarity from AI investments",
+      "image": "/images/persona/4.png"
+    },
+    {
+      "title": "CFOs",
+      "description": "CFOs monitoring adoption vs. outcome contribution",
+      "image": "/images/persona/1.png"
+    },
+    {
+      "title": "Senior Managers",
+      "description": "Senior Managers seeking AI-driven operational efficiency",
+      "image": "/images/persona/3.png"
+    }
+  ],
+  "solutions": [
+    {
+      "title": "AI Adoption Overview",
+      "desc": "Shows which teams and roles use Efforti\u2019s AI features most frequently.",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/01.jpg",
+      "imageDark": "/images/operational-signal/01.jpg"
+    },
+    {
+      "title": "Module-Level Usage Insights",
+      "desc": "Breaks down AI usage across: AI Dashboards Leadership Layer WorkEngine ConversationHub KnowledgeHub",
+      "borderImage": "/images/ns-img-521.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-103%] md:-left-[79%] size-[800px] md:size-[1000px] -z-10 rotate-[255deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/02.jpg",
+      "imageDark": "/images/operational-signal/02.jpg"
+    },
+    {
+      "title": "Efficiency Contribution Indicators",
+      "desc": "Highlights where AI reduces manual work, improves clarity, or accelerates execution.",
+      "borderImage": "/images/ns-img-522.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-107%] md:-left-[88%] size-[800px] md:size-[1000px] -z-10 rotate-[240deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/03.jpg",
+      "imageDark": "/images/operational-signal/03.jpg"
+    },
+    {
+      "title": "Underutilization Alerts",
+      "desc": "Identifies teams or functions not fully leveraging AI capabilities.",
+      "borderImage": "/images/ns-img-501.png",
+      "borderClass": "absolute pointer-events-none top-[-143%] md:-top-[117%] left-[-72%] md:-left-[37%] size-[1000px] -z-10 rotate-[245deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/04.jpg",
+      "imageDark": "/images/operational-signal/04.jpg"
+    },
+    {
+      "title": "Trend Tracking",
+      "desc": "Reveals weekly, monthly, and quarterly usage patterns.",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/05.jpg",
+      "imageDark": "/images/operational-signal/05.jpg"
+    }
+  ],
+  "howWorks": [
+    "AI summaries",
+    "AI check-ins",
+    "Automated follow-ups",
+    "Conversation-to-insight queries",
+    "WorkEngine automations",
+    "KnowledgeHub extractions"
+  ],
+  "outcomesPointers": [
+    {
+      "text": "A reliable, real-time view of organizational execution",
+      "delay": 0.4
+    },
+    {
+      "text": "Faster detection of blockers and drift",
+      "delay": 0.4
+    },
+    {
+      "text": "Alignment between leadership expectations and actual work",
+      "delay": 0.4
+    },
+    {
+      "text": "Fewer status meetings and manual check-ins",
+      "delay": 0.4
+    },
+    {
+      "text": "Higher predictability across timelines and deliverables",
+      "delay": 0.4
+    }
+  ],
+  "statPointers": [
+    {
+      "delay": 0.3,
+      "text": "Reduction in visibility conflicts",
+      "value": 70
+    },
+    {
+      "delay": 0.3,
+      "text": "Faster onboarding with structured role mapping",
+      "value": 50
+    },
+    {
+      "delay": 0.3,
+      "text": "Clean access hygiene across teams",
+      "value": 100
+    },
+    {
+      "delay": 0.3,
+      "text": "Better alignment of ownership and accountability",
+      "value": 2,
+      "suffix": "x"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "heroSection": {
+    "heading": "Know instantly where teams are aligned -- and where",
+    "gradientHeading": " they're drifting.",
+    "description": "Alignment Radar shows leaders where expectations, priorities, and execution are out of sync. It highlights misalignment early, enabling fast correction before it leads to delays, rework, or quality issues.",
+    "microDescription": "",
+    "centerImage": "/images/features/ai-dashboard/Alignment Radar /Hero(1152 \u00d7 808 px).jpg",
+    "leftImage": "/images/features/ai-dashboard/Alignment Radar /Hero(560 \u00d7 770 px)-01.jpg",
+    "rightImage": "/images/features/ai-dashboard/Alignment Radar /Hero(560 \u00d7 770 px)-02.jpg",
+    "extremeLeftImage": "/images/features/ai-dashboard/Alignment Radar /Hero(716 \u00d7 1056 px)-01.jpg",
+    "extremeRightImage": "/images/features/ai-dashboard/Alignment Radar /Hero(716 \u00d7 1056 px)-02.jpg"
+  },
+  "problemSection": {
+    "heading": "Alignment drifts fast -- leaders",
+    "gradientHeading": "see it slow.",
+    "problemPointers": [
+      "Teams interpret priorities differently",
+      "Deliverables drift from leadership expectations",
+      "Execution lags because alignment is assumed, not verified",
+      "Cross-team work suffers most when alignment breaks",
+      "Leaders discover misalignment only during review meetings"
+    ]
+  },
+  "whoExperiences": [
+    {
+      "title": "CEOs",
+      "description": "CEOs needing high-level consistency across the organization",
+      "image": "/images/persona/4.png"
+    },
+    {
+      "title": "Senior Managers",
+      "description": "Senior Managers overseeing multiple teams with competing priorities",
+      "image": "/images/persona/1.png"
+    },
+    {
+      "title": "Project Managers",
+      "description": "Project Managers trying to keep cross-functional projects in sync",
+      "image": "/images/persona/3.png"
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Priority Alignment Tracking",
+      "desc": "Shows whether teams focus on leadership-defined priorities.",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/01.jpg",
+      "imageDark": "/images/operational-signal/01.jpg"
+    },
+    {
+      "title": "Expectation vs. Execution Analysis",
+      "desc": "Compares intended outcomes with actual execution behavior.",
+      "borderImage": "/images/ns-img-521.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-103%] md:-left-[79%] size-[800px] md:size-[1000px] -z-10 rotate-[255deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/02.jpg",
+      "imageDark": "/images/operational-signal/02.jpg"
+    },
+    {
+      "title": "Cross-Team Alignment Monitoring",
+      "desc": "Identifies where multi-team initiatives begin drifting apart.",
+      "borderImage": "/images/ns-img-522.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-107%] md:-left-[88%] size-[800px] md:size-[1000px] -z-10 rotate-[240deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/03.jpg",
+      "imageDark": "/images/operational-signal/03.jpg"
+    },
+    {
+      "title": "Direction Drift Detection",
+      "desc": "Surfaces subtle misalignment in decisions, task activity, and communication patterns.",
+      "borderImage": "/images/ns-img-501.png",
+      "borderClass": "absolute pointer-events-none top-[-143%] md:-top-[117%] left-[-72%] md:-left-[37%] size-[1000px] -z-10 rotate-[245deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/04.jpg",
+      "imageDark": "/images/operational-signal/04.jpg"
+    },
+    {
+      "title": "Alignment Score",
+      "desc": "Provides a simple, leadership-ready metric indicating overall alignment health.",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/05.jpg",
+      "imageDark": "/images/operational-signal/05.jpg"
+    }
+  ],
+  "howWorks": [
+    "Meeting insights",
+    "Daily Pulse updates",
+    "Action item patterns",
+    "Task activity",
+    "Communication cues",
+    "Priority markers"
+  ],
+  "outcomesPointers": [
+    {
+      "text": "A reliable, real-time view of organizational execution",
+      "delay": 0.4
+    },
+    {
+      "text": "Faster detection of blockers and drift",
+      "delay": 0.4
+    },
+    {
+      "text": "Alignment between leadership expectations and actual work",
+      "delay": 0.4
+    },
+    {
+      "text": "Fewer status meetings and manual check-ins",
+      "delay": 0.4
+    },
+    {
+      "text": "Higher predictability across timelines and deliverables",
+      "delay": 0.4
+    }
+  ],
+  "statPointers": [
+    {
+      "delay": 0.3,
+      "text": "Reduction in visibility conflicts",
+      "value": 70
+    },
+    {
+      "delay": 0.3,
+      "text": "Faster onboarding with structured role mapping",
+      "value": 50
+    },
+    {
+      "delay": 0.3,
+      "text": "Clean access hygiene across teams",
+      "value": 100
+    },
+    {
+      "delay": 0.3,
+      "text": "Better alignment of ownership and accountability",
+      "value": 2,
+      "suffix": "x"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "heroSection": {
+    "heading": "Ask Efforti anything - get instant, structured insights based on",
+    "gradientHeading": "real execution signals.",
+    "description": "Chat-to-Insight lets leaders ask natural questions and receive crisp, leadership-grade intelligence pulled directly from Efforti's execution data layer. No dashboards. No filters. No digging. Just answers.",
+    "centerImage": "/images/features/ai-conversationhub/Chat-to-Insight/Hero(1152 \u00d7 808 px).jpg",
+    "leftImage": "/images/features/ai-conversationhub/Chat-to-Insight/Hero(560 \u00d7 770 px)-01.jpg",
+    "rightImage": "/images/features/ai-conversationhub/Chat-to-Insight/Hero(560 \u00d7 770 px)-02.jpg",
+    "extremeLeftImage": "/images/features/ai-conversationhub/Chat-to-Insight/Hero(716 \u00d7 1056 px)-01.jpg",
+    "extremeRightImage": "/images/features/ai-conversationhub/Chat-to-Insight/Hero(716 \u00d7 1056 px)-02.jpg"
+  },
+  "problemSection": {
+    "heading": "Leaders don't need more dashboards -- they",
+    "gradientHeading": "need answers.",
+    "problemPointers": [
+      "Leadership questions often go unanswered because dashboards hide crucial context",
+      "Managers waste hours gathering data from multiple tools",
+      "Teams manually assemble insights for recurring leadership queries",
+      "Patterns and blockers remain buried inside conversations and meetings",
+      "Slow insight discovery delays decisions and execution"
+    ]
+  },
+  "whoExperiences": [
+    {
+      "title": "CEOs",
+      "description": "CEOs needing clarity on risk, progress, and accountability",
+      "image": "/images/persona/4.png"
+    },
+    {
+      "title": "Senior Managers",
+      "description": "Senior Managers overseeing multiple fast-moving teams",
+      "image": "/images/persona/1.png"
+    },
+    {
+      "title": "Project Managers",
+      "description": "PMs tired of answering where do we stand again and again",
+      "image": "/images/persona/3.png"
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Natural-Language Insight Retrieval",
+      "desc": "Leaders ask questions such as: \u201cWhat slowed us down this week?\u201d \u201cWhere are blockers piling up?\u201d \u201cWhich team is drifting off priority?\u201d \u201cWhat changed since last update?\u201d",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/01.jpg",
+      "imageDark": "/images/operational-signal/01.jpg"
+    },
+    {
+      "title": "Multi-Signal Interpretation",
+      "desc": "Efforti aggregates insights from: Check-In Agents Blocker Radar Gap Analysis Meeting Insights Alignment Radar Value Tracker",
+      "borderImage": "/images/ns-img-521.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-103%] md:-left-[79%] size-[800px] md:size-[1000px] -z-10 rotate-[255deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/02.jpg",
+      "imageDark": "/images/operational-signal/02.jpg"
+    },
+    {
+      "title": "Decision-Ready Answers",
+      "desc": "Insight cards include: Key blockers Alignment health Ownership clarity Timeline risks Priority drift Recommended actions",
+      "borderImage": "/images/ns-img-522.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-107%] md:-left-[88%] size-[800px] md:size-[1000px] -z-10 rotate-[240deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/03.jpg",
+      "imageDark": "/images/operational-signal/03.jpg"
+    },
+    {
+      "title": "Intelligent Context Awareness",
+      "desc": "Efforti understands implicit references: \u201cWhat's happening with the launch?\u201d \u2192 Automatically identifies workstreams, dependencies, and recent activity.",
+      "borderImage": "/images/ns-img-501.png",
+      "borderClass": "absolute pointer-events-none top-[-143%] md:-top-[117%] left-[-72%] md:-left-[37%] size-[1000px] -z-10 rotate-[245deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/04.jpg",
+      "imageDark": "/images/operational-signal/04.jpg"
+    },
+    {
+      "title": "Cross-Channel Access",
+      "desc": "Ask inside: Efforti \u2022 Slack \u2022 Microsoft Teams",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/05.jpg",
+      "imageDark": "/images/operational-signal/05.jpg"
+    }
+  ],
+  "howWorks": [
+    "Reads the question",
+    "Identifies the underlying intent",
+    "Pulls signals from every intelligence module",
+    "Interprets patterns, risk, and context",
+    "Generates a clean, structured insight card"
+  ],
+  "outcomesPointers": [
+    {
+      "text": "A reliable, real-time view of organizational execution",
+      "delay": 0.4
+    },
+    {
+      "text": "Faster detection of blockers and drift",
+      "delay": 0.4
+    },
+    {
+      "text": "Alignment between leadership expectations and actual work",
+      "delay": 0.4
+    },
+    {
+      "text": "Fewer status meetings and manual check-ins",
+      "delay": 0.4
+    },
+    {
+      "text": "Higher predictability across timelines and deliverables",
+      "delay": 0.4
+    }
+  ],
+  "statPointers": [
+    {
+      "delay": 0.3,
+      "text": "Reduction in visibility conflicts",
+      "value": 70
+    },
+    {
+      "delay": 0.3,
+      "text": "Faster onboarding with structured role mapping",
+      "value": 50
+    },
+    {
+      "delay": 0.3,
+      "text": "Clean access hygiene across teams",
+      "value": 100
+    },
+    {
+      "delay": 0.3,
+      "text": "Better alignment of ownership and accountability",
+      "value": 2,
+      "suffix": "x"
+    }
+  ]
+}

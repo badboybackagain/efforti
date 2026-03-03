@@ -1,0 +1,150 @@
+{
+  "hero": {
+    "pillText": "AI Dashboard",
+    "heading": "A Real-Time Intelligence Dashboard for",
+    "gradientHeading": "Leadership Clarity",
+    "description": "Efforti's AI Dashboards turn scattered updates and invisible effort into a live, leadership-grade intelligence system. Leaders see execution truth in real time--workloads, blockers, alignment, priorities, and risks--without chasing a single update.",
+    "ctaText": "Book Demo",
+    "ctaRoute": "/contact/book-demo",
+    "rightImage": "/images/features/features-hero/aidashboard.jpg"
+  },
+  "features": {
+    "items": [
+      {
+        "title": "Daily Pulse",
+        "image": "/images/features/ai-dashboard/daily-pulse.jpg",
+        "route": "/features/ai-dashboard/daily-pulse"
+      },
+      {
+        "title": "Effort Map",
+        "image": "/images/features/ai-dashboard/effort-map.jpg",
+        "route": "/features/ai-dashboard/effort-map"
+      },
+      {
+        "title": "Blocker Radar",
+        "image": "/images/features/ai-dashboard/blocker-radar.jpg",
+        "route": "/features/ai-dashboard/blocker-radar"
+      },
+      {
+        "title": "Meeting Insights",
+        "image": "/images/features/ai-dashboard/meeting-insights.jpg",
+        "route": "/features/ai-dashboard/meeting-insights"
+      },
+      {
+        "title": "Clarity Radar",
+        "image": "/images/features/ai-dashboard/clarity-radar.jpg",
+        "route": "/features/ai-dashboard/clarity-radar"
+      },
+      {
+        "title": "Alignment Radar",
+        "image": "/images/features/ai-dashboard/alignment-radar.jpg",
+        "route": "/features/ai-dashboard/alignment-radar"
+      },
+      {
+        "title": "Value Tracker",
+        "image": "/images/features/ai-dashboard/value-tracker.jpg",
+        "route": "/features/ai-dashboard/value-tracker"
+      },
+      {
+        "title": "AI Usage",
+        "image": "/images/features/ai-dashboard/ai-usage.jpg",
+        "route": "/features/ai-dashboard/ai-usage-view"
+      },
+      {
+        "title": "CFO View",
+        "image": "/images/features/ai-dashboard/cfo-view.jpg",
+        "route": "/features/ai-dashboard/cfo-view"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How Efforti Builds",
+    "gradientHeading": "Intelligence Automatically",
+    "description": "Built to support ambitious founders, agile teams, and visionary entrepreneurs. We turn ideas into strategic, user-first digital products.",
+    "steps": [
+      {
+        "title": "Capture",
+        "description": "Efforti captures signals from work activity, communication, context, and task behavior.",
+        "icon": "/svg/steps/capture.svg"
+      },
+      {
+        "title": "Interpret",
+        "description": "AI interprets these signals into effort patterns, risks, blockers, drift, and alignment issues.",
+        "icon": "/svg/steps/interpret.svg"
+      },
+      {
+        "title": "Visualize",
+        "description": "Dashboards reveal execution truth--unbiased, complete, and real-time.",
+        "icon": "/svg/steps/visualize.svg"
+      },
+      {
+        "title": "Predict",
+        "description": "Efforti forecasts delays, workload stress, and early signs of misalignment.",
+        "icon": "/svg/steps/predict.svg"
+      },
+      {
+        "title": "Recommend",
+        "description": "Efforti suggests reallocations, follow-ups, or next steps to keep execution on track.",
+        "icon": "/svg/steps/recommend.svg"
+      }
+    ]
+  },
+  "useCases": {
+    "heading": "Designed for Modern",
+    "gradientHeading": " Leadership Workflows",
+    "description": "Every leadership layer gains the visibility needed for predictable execution.",
+    "people": [
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "CEO / Founder",
+        "desc": "See organizational health, early risk signals, and effort allocation against strategic goals."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Jordan Rivera",
+        "position": "Senior Manager / HOD",
+        "desc": "Track alignment, map workloads, and detect risks without manual reporting."
+      },
+      {
+        "image": "/images/peoplevector/female.png",
+        "name": "Taylor Chen",
+        "position": "Project Manager / Delivery Owner",
+        "desc": "Spot live blockers, monitor workload pressure, and access structured planning insights."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Mike Chen",
+        "position": "Operations Lead / PMO",
+        "desc": "Map dependencies, surface execution gaps, and understand value contribution."
+      }
+    ]
+  },
+  "dashboard": {
+    "heading": "The Dashboard That Shows What's",
+    "gradientHeading": "Actually Happening",
+    "description": "Leaders don't need more task boards -- they need execution truth.",
+    "statPointers": [
+      {
+        "delay": 0.3,
+        "text": "Managerial time saved",
+        "value": 30
+      },
+      {
+        "delay": 0.3,
+        "text": "Reduction in execution delays",
+        "value": 25
+      },
+      {
+        "delay": 0.3,
+        "text": "Faster Delivery Cycles",
+        "value": 40
+      },
+      {
+        "delay": 0.3,
+        "text": "Higher cross-team alignment",
+        "value": 20
+      }
+    ]
+  }
+}

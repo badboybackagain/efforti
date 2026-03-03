@@ -1,0 +1,134 @@
+{
+  "heroSection": {
+    "heading": "Your Real-time snapshot of",
+    "gradientHeading": "organizational execution.",
+    "description": "Daily Pulse gives leaders a continuously refreshed view of how work is progressing, where effort is flowing, and what requires intervention--without manual check-ins or status meetings.",
+    "centerImage": "/images/features/knowledgehub/Document Inventory/Hero(1152 \u00d7 808 px).jpg",
+    "leftImage": "/images/features/knowledgehub/Document Inventory/Hero(560 \u00d7 770 px)-01.jpg",
+    "rightImage": "/images/features/knowledgehub/Document Inventory/Hero(560 \u00d7 770 px)-02.jpg",
+    "extremeLeftImage": "/images/features/knowledgehub/Document Inventory/Hero(716 \u00d7 1056 px)-01.jpg",
+    "extremeRightImage": "/images/features/knowledgehub/Document Inventory/Hero(716 \u00d7 1056 px)-02.jpg"
+  },
+  "problemSection": {
+    "heading": "Execution slows when information is scattered, outdated, or",
+    "gradientHeading": "hard to find.",
+    "problemPointers": [
+      "Critical documents buried in chats, drives, or email threads",
+      "Teams unknowingly using outdated versions",
+      "No defined ownership of documents",
+      "Leaders can't verify which information is current or relevant",
+      "PMs repeatedly share the same files across functions"
+    ]
+  },
+  "whoExperiences": [
+    {
+      "title": "CEOs",
+      "description": "CEOs / CXOs needing verified information for decisions",
+      "image": "/images/persona/4.png"
+    },
+    {
+      "title": "Senior Managers",
+      "description": "Managers validating scopes, requirements, timelines",
+      "image": "/images/persona/1.png"
+    },
+    {
+      "title": "Project Managers",
+      "description": "PMs coordinating documentation across cross-functional teams",
+      "image": "/images/persona/3.png"
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Automated Document Mapping",
+      "desc": "Efforti scans connected tools and automatically gathers documents from: Cloud drives Project management tools Email extracts Chat attachments Internal repositories",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/01.jpg",
+      "imageDark": "/images/operational-signal/01.jpg"
+    },
+    {
+      "title": "Intelligent Categorization",
+      "desc": "Documents are tagged by: Project, goal, team Owner Relevance Workflow linkage Frequency of use Version history",
+      "borderImage": "/images/ns-img-521.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-103%] md:-left-[79%] size-[800px] md:size-[1000px] -z-10 rotate-[255deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/02.jpg",
+      "imageDark": "/images/operational-signal/02.jpg"
+    },
+    {
+      "title": "Context-Aware Document Surfacing",
+      "desc": "Efforti surfaces the right document at the right time: During check-ins In Smart Follow-Ups Inside insight queries When blockers relate to outdated documentation",
+      "borderImage": "/images/ns-img-522.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-107%] md:-left-[88%] size-[800px] md:size-[1000px] -z-10 rotate-[240deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/03.jpg",
+      "imageDark": "/images/operational-signal/03.jpg"
+    },
+    {
+      "title": "Missing or Outdated Document Alerts",
+      "desc": "Efforti detects when: Required documents don\u2019t exist Versions are outdated Teams reference old files",
+      "borderImage": "/images/ns-img-501.png",
+      "borderClass": "absolute pointer-events-none top-[-143%] md:-top-[117%] left-[-72%] md:-left-[37%] size-[1000px] -z-10 rotate-[245deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/04.jpg",
+      "imageDark": "/images/operational-signal/04.jpg"
+    },
+    {
+      "title": "Searchless Retrieval",
+      "desc": "Ask: \u201cShow me the latest scope document\u201d \u2192 Efforti delivers the correct version instantly.",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/05.jpg",
+      "imageDark": "/images/operational-signal/05.jpg"
+    }
+  ],
+  "howWorks": [
+    "Scans documents across all connected tools",
+    "Maps metadata and execution context",
+    "Auto-tags and cross-indexes",
+    "Surfaces documents in workflow moments",
+    "Flags outdated or missing assets"
+  ],
+  "outcomesPointers": [
+    {
+      "text": "A reliable, real-time view of organizational execution",
+      "delay": 0.4
+    },
+    {
+      "text": "Faster detection of blockers and drift",
+      "delay": 0.4
+    },
+    {
+      "text": "Alignment between leadership expectations and actual work",
+      "delay": 0.4
+    },
+    {
+      "text": "Fewer status meetings and manual check-ins",
+      "delay": 0.4
+    },
+    {
+      "text": "Higher predictability across timelines and deliverables",
+      "delay": 0.4
+    }
+  ],
+  "statPointers": [
+    {
+      "delay": 0.3,
+      "text": "Reduction in visibility conflicts",
+      "value": 70
+    },
+    {
+      "delay": 0.3,
+      "text": "Faster onboarding with structured role mapping",
+      "value": 50
+    },
+    {
+      "delay": 0.3,
+      "text": "Clean access hygiene across teams",
+      "value": 100
+    },
+    {
+      "delay": 0.3,
+      "text": "Better alignment of ownership and accountability",
+      "value": 2,
+      "suffix": "x"
+    }
+  ]
+}

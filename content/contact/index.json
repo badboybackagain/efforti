@@ -1,0 +1,58 @@
+{
+  "form": {
+    "heading": "Get in",
+    "headingEmphasis": "Touch",
+    "subheading": "Reach out and we'll get in touch within 24 hours.",
+    "leftTitle": "We’re here to help you Lead with clarity",
+    "leftDescription": "Whether you want a product walkthrough, need guidance choosing the right plan, or simply want to explore if Efforti fits your workflow — we’re just one message away.",
+    "leftImage": "/images/contact/4.png",
+    "formTitle": "Contact us",
+    "formSubtitle": "Our team typically replies within one business day.",
+    "submitLabel": "Send Message",
+    "successMessage": "Thanks! We have received your message and will reach out within 24 hours.",
+    "replyNote": "Our team typically replies within one business day.",
+    "roleOptions": ["Product", "Engineering", "Marketing", "Sales", "Operations", "Other"],
+    "reasonOptions": ["Sales", "Support", "Partnerships", "General Inquiry"]
+  },
+  "channels": {
+    "heading": "Prefer a quicker channel?",
+    "description": "Let's connect and get you the answers you need.",
+    "cards": [
+      {
+        "image": "/images/contact/1.jpg",
+        "title": "Email Support",
+        "description": "Best for technical, billing or detailed questions",
+        "buttonLabel": "Email Support",
+        "buttonHref": "mailto:contactsales@remotedesk.com?subject=Email%20Support&body=Hi%20Efforti%20team%2C%0AI%E2%80%99d%20like%20to%20learn%20more%20about%20Efforti%20and%20how%20it%20can%20help%20with%20productivity%20and%20accountability.%20Please%20get%20in%20touch.",
+        "footerText": "Response within 24 hours"
+      },
+      {
+        "image": "/images/contact/2.jpg",
+        "title": "Chat",
+        "description": "Get instant answers, 24/7 - no waiting",
+        "buttonLabel": "Start Chat",
+        "buttonHref": "https://wa.me/917447447800?text=Hi%20%F0%9F%91%8B%20I%E2%80%99m%20visiting%20the%20Efforti%20website%20and%20would%20like%20to%20know%20more%20about%20how%20Efforti%20works.",
+        "buttonTargetBlank": true,
+        "footerText": "Fastest Response"
+      },
+      {
+        "image": "/images/contact/3.jpg",
+        "title": "For Partnerships",
+        "description": "For collaborations or enterprise enquiries.",
+        "buttonLabel": "Contact Partnerships",
+        "buttonHref": "mailto:contactsales@remotedesk.com?subject=Email%20Support&body=Hi%20Efforti%20team%2C%0AI%E2%80%99d%20like%20to%20learn%20more%20about%20Efforti%20and%20how%20it%20can%20help%20with%20productivity%20and%20accountability.%20Please%20get%20in%20touch.",
+        "footerText": "We will route you to the right team"
+      }
+    ]
+  },
+  "location": {
+    "heading": "Efforti HQ (India)",
+    "subheading": "Our Location",
+    "cardTitle": "Visit our India HQ",
+    "addressLabel": "Office Address",
+    "address": "Giga Space IT Park, Viman Nagar, Pune, Maharashtra 411014",
+    "hoursLabel": "Operating Hours",
+    "hours": "Monday–Friday, 9 AM–7 PM IST",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1891.122594421765!2d73.91836098862022!3d18.562981545634727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c143eb41d0e5%3A0x4f4b437773786461!2sGIGA%20SPACE%20IT%20PARK%2C%20Clover%20Park%2C%20Viman%20Nagar%2C%20Pune%2C%20Maharashtra%20411014!5e0!3m2!1sen!2sin!4v1768008096603!5m2!1sen!2sin"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "hero": {
+    "pillText": "AI WorkEngine",
+    "heading": "AI WorkEngine That Eliminates",
+    "gradientHeading": "Execution Drag Automatically",
+    "description": "Efforti's AI WorkEngine analyzes workflows, detects gaps, triggers reminders, generates summaries, and automates operational alignment. It replaces manual follow-ups, planning chaos, and spreadsheet-driven management. As one of the most advanced AI tools for real execution, it keeps teams moving without leaders pushing progress manually.",
+    "ctaText": "Book Demo",
+    "ctaRoute": "/contact/book-demo",
+    "rightImage": "/images/features/features-hero/aiworkengine.jpg"
+  },
+  "features": {
+    "items": [
+      {
+        "title": "Data Understanding",
+        "image": "/images/features/ai-workengine/dataunderstanding.jpg",
+        "description": "Reads workflow, communication, and priority patterns",
+        "route": "/features/ai-workengine/data-understanding"
+      },
+      {
+        "title": "Gap Analysis Engine",
+        "image": "/images/features/ai-workengine/gapanalysisengine.jpg",
+        "description": "Performs automated gap detection across tasks and workflows",
+        "route": "/features/ai-workengine/gap-analysis"
+      },
+      {
+        "title": "Auto Reminders & Nudges",
+        "image": "/images/features/ai-workengine/autoremindersnudges.jpg",
+        "description": "Sends contextual nudges based on workflow logic--not static timers",
+        "route": "/features/ai-workengine/auto-reminder"
+      },
+      {
+        "title": "AI Summaries",
+        "image": "/images/features/ai-workengine/aisummaries.jpg",
+        "description": "Generates structured summaries for meetings, threads, and updates",
+        "route": "/features/ai-workengine/smart-summaries"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How the Leadership Layer Powers",
+    "gradientHeading": "Intelligent Execution",
+    "description": "Built to support ambitious founders, agile teams, and visionary entrepreneurs. We turn ideas into strategic, user-first digital products.",
+    "steps": [
+      {
+        "title": "Identify Workflow Signals",
+        "description": "Efforti reads communication threads, task movements, and emerging delays.",
+        "icon": "/svg/steps/workflow.svg"
+      },
+      {
+        "title": "Detect Gaps Automatically",
+        "description": "AI performs continuous gap analysis to catch missing ownership, overdue steps, and stalled work.",
+        "icon": "/svg/steps/interpret.svg"
+      },
+      {
+        "title": "Trigger Smart Reminders",
+        "description": "Efforti sends contextual nudges tied to real workflow logic rather than fixed timers.",
+        "icon": "/svg/steps/visualize.svg"
+      },
+      {
+        "title": "Generate AI Summaries",
+        "description": "Structured summaries replace scattered notes, meeting recaps, and manual reporting.",
+        "icon": "/svg/steps/summary.svg"
+      },
+      {
+        "title": "Maintain Momentum",
+        "description": "Teams move forward smoothly--without leaders carrying the execution burden.",
+        "icon": "/svg/steps/momentum.svg"
+      }
+    ]
+  },
+  "useCases": {
+    "heading": "The Engine Behind",
+    "gradientHeading": " High-Velocity Teams",
+    "description": "Every operational role benefits from WorkEngine's automated clarity and momentum.",
+    "people": [
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "CEO / Founder",
+        "desc": "Gain visibility into execution without micromanaging. Automated summaries offer transparency comparable to cost-benefit analysis."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Jordan Rivera",
+        "position": "Senior Manager / HOD",
+        "desc": "Reduce alignment overhead with automated reminders. Gap detection prevents late escalations and bottlenecks."
+      },
+      {
+        "image": "/images/peoplevector/female.png",
+        "name": "Taylor Chen",
+        "position": "Project Manager / Delivery Lead",
+        "desc": "Use an AI-driven daily planner for sprints, tasks, and cross-team dependencies. Summaries strengthen standups and retros."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Mike Chen",
+        "position": "Operations Lead / PMO",
+        "desc": "Run continuous gap analysis for workflow quality. Identify systemic friction similar to a micro-level PESTEL analysis."
+      },
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "Team Members",
+        "desc": "Supportive nudges replace follow-up pressure. Clear responsibility views prevent missed tasks."
+      }
+    ]
+  },
+  "dashboard": {
+    "heading": "Automated Execution Without",
+    "gradientHeading": "Manual Oversight",
+    "description": "The WorkEngine keeps execution flowing -- even in distributed or high-velocity teams.",
+    "statPointers": [
+      {
+        "delay": 0.3,
+        "text": "Reduction in operational drag",
+        "value": 30
+      },
+      {
+        "delay": 0.3,
+        "text": "Faster delivery cycles",
+        "value": 40
+      },
+      {
+        "delay": 0.3,
+        "text": "Drop in avoidable delays",
+        "value": 25
+      },
+      {
+        "delay": 0.3,
+        "text": "Increase in execution consistency",
+        "value": 20
+      }
+    ]
+  }
+}

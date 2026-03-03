@@ -1,0 +1,116 @@
+{
+  "form": {
+    "heading": "Schedule Your",
+    "headingEmphasis": "Demo",
+    "subheading": "Reach out and we'll get in touch within 24 hours.",
+    "leftTitle": "See how Efforti brings clarity, alignment, and execution intelligence to your organization.",
+    "leftDescription": "A live, guided walkthrough designed for leaders who want to eliminate operational chaos, detect blockers early, and run high-velocity teams—without micromanagement.",
+    "leftImage": "/images/contact/5.jpg",
+    "formTitle": "Contact us",
+    "formSubtitle": "Our team typically replies within one business day.",
+    "submitLabel": "Send Message",
+    "successMessage": "Thanks! We have received your request and will schedule your demo within 24 hours.",
+    "replyNote": "Our team typically replies within one business day.",
+    "roleOptions": ["Product", "Engineering", "Marketing", "Sales", "Operations", "Other"],
+    "companySizeOptions": ["1-10", "11-50", "51-200", "201-500", "501-1000", "1000+"],
+    "goalLabel": "What would you like to achieve with Efforti?"
+  },
+  "learn": {
+    "badge": "Why Book a demo",
+    "heading": "What you’ll learn in your",
+    "headingEmphasis": "30-minute session",
+    "items": [
+      {
+        "image": "/images/features/ai-dashboard/daily-pulse.jpg",
+        "title": "Real-time visibility across teams",
+        "description": "See how Efforti surfaces workloads, blockers, priorities, and execution signals in one integrated dashboard."
+      },
+      {
+        "image": "/images/features/ai-dashboard/effort-map.jpg",
+        "title": "Predictive & prescriptive execution intelligence",
+        "description": "Learn how Efforti identifies risks early and recommends proactive next steps."
+      },
+      {
+        "image": "/images/features/ai-dashboard/meeting-insights.jpg",
+        "title": "Automated alignment workflows",
+        "description": "Experience how Efforti eliminates manual follow-ups, status chasing, and miscommunication."
+      }
+    ]
+  },
+  "useCases": {
+    "heading": "Designed for leadership teams who need ",
+    "gradientHeading": " execution clarity",
+    "description": "",
+    "people": [
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "Founders & CEOs",
+        "desc": "Gain unified visibility across workflows, teams, priorities, and execution risks."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Jordan Rivera",
+        "position": "PMO Leaders",
+        "desc": "Eliminate status reporting fatigue and drive predictable project delivery."
+      },
+      {
+        "image": "/images/peoplevector/female.png",
+        "name": "Taylor Chen",
+        "position": "Senior Managers",
+        "desc": "Automate follow-ups, reduce operational drag, and maintain cross-team alignment."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Mike Chen",
+        "position": "Project Managers",
+        "desc": "Spot blockers early, track dependencies, and run predictable execution cycles."
+      }
+    ]
+  },
+  "dashboard": {
+    "heading": "What organizations achieve with",
+    "gradientHeading": "Efforti",
+    "description": "Leaders don’t need more task boards — they need execution truth.",
+    "statPointers": [
+      {
+        "text": "Time saved for managers",
+        "value": 30,
+        "suffix": "+"
+      },
+      {
+        "text": "Fewer delays",
+        "value": 25,
+        "suffix": "+"
+      },
+      {
+        "text": "Faster delivery cycles",
+        "value": 40,
+        "suffix": "+"
+      },
+      {
+        "text": "Stronger cross-team alignment",
+        "value": 20,
+        "suffix": "+"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this a generic product tour?",
+      "answer": "No. Your demo is fully personalized based on your workflows, team size, and objectives."
+    },
+    {
+      "question": "Do we need to prepare anything?",
+      "answer": "No preparation is required. Our experts guide you through Efforti step-by-step to maximize visibility and alignment."
+    },
+    {
+      "question": "How long is the demo?",
+      "answer": "Demos typically last 20–30 minutes, offering a guided walkthrough of clarity, alignment, and execution intelligence features."
+    },
+    {
+      "question": "Is the demo free?",
+      "answer": "Yes, the demo is completely free, giving leaders a firsthand experience of Efforti’s predictive and prescriptive execution tools."
+    }
+  ]
+}

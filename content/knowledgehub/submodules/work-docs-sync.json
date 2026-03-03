@@ -1,0 +1,135 @@
+{
+  "heroSection": {
+    "heading": "Your Real-time snapshot of",
+    "gradientHeading": "organizational execution.",
+    "description": "Daily Pulse gives leaders a continuously refreshed view of how work is progressing, where effort is flowing, and what requires intervention--without manual check-ins or status meetings.",
+    "centerImage": "/images/features/knowledgehub/Document Sync/Hero(1152 \u00d7 808 px).jpg",
+    "leftImage": "/images/features/knowledgehub/Document Sync/Hero(560 \u00d7 770 px)-01.jpg",
+    "rightImage": "/images/features/knowledgehub/Document Sync/Hero(560 \u00d7 770 px)-02.jpg",
+    "extremeLeftImage": "/images/features/knowledgehub/Document Sync/Hero(716 \u00d7 1056 px)-01.jpg",
+    "extremeRightImage": "/images/features/knowledgehub/Document Sync/Hero(716 \u00d7 1056 px)-02.jpg"
+  },
+  "problemSection": {
+    "heading": "Document chaos happens when tools don't talk to each other -- and execution breaks",
+    "gradientHeading": "when versions drift.",
+    "problemPointers": [
+      "Documents live in multiple systems with no unified sync",
+      "Teams unknowingly reference different versions",
+      "Updates made in one tool never reflect in others",
+      "PMs manually upload, download, and redistribute updated documents",
+      "Leaders lose trust in document accuracy due to version confusion"
+    ]
+  },
+  "whoExperiences": [
+    {
+      "title": "Senior Managers",
+      "description": "Managers needing reliable, up-to-date reference material",
+      "image": "/images/persona/1.png"
+    },
+    {
+      "title": "Project Managers",
+      "description": "PMs juggling documents across client and internal tools",
+      "image": "/images/persona/3.png"
+    },
+    {
+      "title": "Leaders",
+      "description": "Leaders who need confidence that execution uses the latest information",
+      "image": "/images/persona/4.png"
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Multi-Platform Document Synchronization",
+      "desc": "Efforti syncs documents from: Google Drive OneDrive SharePoint Notion Confluence Slack / Teams attachments Project management tool exports",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/01.jpg",
+      "imageDark": "/images/operational-signal/01.jpg"
+    },
+    {
+      "title": "Version Consistency",
+      "desc": "Whenever a synced document changes, Efforti: Detects the change Pulls the new version Updates metadata Refreshes extracted intelligence Notifies affected workflows",
+      "borderImage": "/images/ns-img-521.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-103%] md:-left-[79%] size-[800px] md:size-[1000px] -z-10 rotate-[255deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/02.jpg",
+      "imageDark": "/images/operational-signal/02.jpg"
+    },
+    {
+      "title": "Execution-Aware Syncing",
+      "desc": "Efforti identifies: Which dashboards depend on the document Which teams or projects are impacted Whether updated content changes blockers, risks, or priorities",
+      "borderImage": "/images/ns-img-522.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-107%] md:-left-[88%] size-[800px] md:size-[1000px] -z-10 rotate-[240deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/03.jpg",
+      "imageDark": "/images/operational-signal/03.jpg"
+    },
+    {
+      "title": "Zero Manual Upload Work",
+      "desc": "Efforti eliminates: Re-uploads Re-sharing Manual downloads Link copy-pasting",
+      "borderImage": "/images/ns-img-501.png",
+      "borderClass": "absolute pointer-events-none top-[-143%] md:-top-[117%] left-[-72%] md:-left-[37%] size-[1000px] -z-10 rotate-[245deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/04.jpg",
+      "imageDark": "/images/operational-signal/04.jpg"
+    },
+    {
+      "title": "Sync Health Monitoring",
+      "desc": "Efforti alerts teams when: A connection fails A document moves A link breaks Permissions change",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/05.jpg",
+      "imageDark": "/images/operational-signal/05.jpg"
+    }
+  ],
+  "howWorks": [
+    "Watches connected storage systems",
+    "Detects file changes",
+    "Pulls updated versions",
+    "Re-extracts meaningful content",
+    "Updates dashboards, radars, and insights",
+    "Surfaces documents contextually when relevant"
+  ],
+  "outcomesPointers": [
+    {
+      "text": "A reliable, real-time view of organizational execution",
+      "delay": 0.4
+    },
+    {
+      "text": "Faster detection of blockers and drift",
+      "delay": 0.4
+    },
+    {
+      "text": "Alignment between leadership expectations and actual work",
+      "delay": 0.4
+    },
+    {
+      "text": "Fewer status meetings and manual check-ins",
+      "delay": 0.4
+    },
+    {
+      "text": "Higher predictability across timelines and deliverables",
+      "delay": 0.4
+    }
+  ],
+  "statPointers": [
+    {
+      "delay": 0.3,
+      "text": "Reduction in visibility conflicts",
+      "value": 70
+    },
+    {
+      "delay": 0.3,
+      "text": "Faster onboarding with structured role mapping",
+      "value": 50
+    },
+    {
+      "delay": 0.3,
+      "text": "Clean access hygiene across teams",
+      "value": 100
+    },
+    {
+      "delay": 0.3,
+      "text": "Better alignment of ownership and accountability",
+      "value": 2,
+      "suffix": "x"
+    }
+  ]
+}

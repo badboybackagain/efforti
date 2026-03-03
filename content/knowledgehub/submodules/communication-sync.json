@@ -1,0 +1,135 @@
+{
+  "heroSection": {
+    "heading": "Your Real-time snapshot of",
+    "gradientHeading": "organizational execution.",
+    "description": "Daily Pulse gives leaders a continuously refreshed view of how work is progressing, where effort is flowing, and what requires intervention--without manual check-ins or status meetings.",
+    "centerImage": "/images/features/knowledgehub/Communication Sync/Hero(1152 \u00d7 808 px).jpg",
+    "leftImage": "/images/features/knowledgehub/Communication Sync/Hero(560 \u00d7 770 px)-01.jpg",
+    "rightImage": "/images/features/knowledgehub/Communication Sync/Hero(560 \u00d7 770 px)-02.jpg",
+    "extremeLeftImage": "/images/features/knowledgehub/Communication Sync/Hero(716 \u00d7 1056 px)-01.jpg",
+    "extremeRightImage": "/images/features/knowledgehub/Communication Sync/Hero(716 \u00d7 1056 px)-02.jpg"
+  },
+  "problemSection": {
+    "heading": "Critical information lives inside conversations -- but never makes",
+    "gradientHeading": "it into execution.",
+    "problemPointers": [
+      "Decisions made in Slack/Teams never reach tools",
+      "Blockers get mentioned casually and disappear",
+      "Updates arrive as messages but never hit dashboards",
+      "Leaders lose visibility into what's actually happening",
+      "PMs chase context buried deep in chat threads",
+      "Misalignment grows because communication isn't connected to work"
+    ]
+  },
+  "whoExperiences": [
+    {
+      "title": "Senior Managers",
+      "description": "Managers who depend on timely communication",
+      "image": "/images/persona/1.png"
+    },
+    {
+      "title": "Project Managers",
+      "description": "PMs consolidating updates across multiple channels",
+      "image": "/images/persona/3.png"
+    },
+    {
+      "title": "CEOs",
+      "description": "Leaders who want fast insight without reading threads",
+      "image": "/images/persona/4.png"
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Cross-Channel Syncing",
+      "desc": "Efforti syncs with: Slack Microsoft Teams Efforti\u2019s internal communication",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/01.jpg",
+      "imageDark": "/images/operational-signal/01.jpg"
+    },
+    {
+      "title": "Decision & Update Extraction",
+      "desc": "Efforti pulls out: Informal updates Decisions Blockers Clarifications Next steps Deadlines And maps them into execution workflows automatically.",
+      "borderImage": "/images/ns-img-521.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-103%] md:-left-[79%] size-[800px] md:size-[1000px] -z-10 rotate-[255deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/02.jpg",
+      "imageDark": "/images/operational-signal/02.jpg"
+    },
+    {
+      "title": "Thread-to-Execution Linking",
+      "desc": "Efforti identifies the correct project, task, or workstream even when teams don\u2019t tag anything.",
+      "borderImage": "/images/ns-img-522.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-107%] md:-left-[88%] size-[800px] md:size-[1000px] -z-10 rotate-[240deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/03.jpg",
+      "imageDark": "/images/operational-signal/03.jpg"
+    },
+    {
+      "title": "Ownership & Priority Detection",
+      "desc": "Efforti detects statements like: \u201cI\u2019ll take this up.\u201d \u201cThis is blocked by X.\u201d \u201cWe\u2019ll deliver by Monday.\u201d \u201cWe need to align on this.\u201d Then routes them to dashboards or follow-up engines.",
+      "borderImage": "/images/ns-img-501.png",
+      "borderClass": "absolute pointer-events-none top-[-143%] md:-top-[117%] left-[-72%] md:-left-[37%] size-[1000px] -z-10 rotate-[245deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/04.jpg",
+      "imageDark": "/images/operational-signal/04.jpg"
+    },
+    {
+      "title": "Noise Filtering",
+      "desc": "Efforti filters out irrelevant chatter and captures only the signals that impact execution.",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/05.jpg",
+      "imageDark": "/images/operational-signal/05.jpg"
+    }
+  ],
+  "howWorks": [
+    "Efforti monitors conversations for execution signals",
+    "Extracts meaningful updates, decisions, blockers, or risks",
+    "Syncs extracted data",
+    "Maps conversations to workstreams",
+    "Alerts managers of critical communication signals"
+  ],
+  "outcomesPointers": [
+    {
+      "text": "A reliable, real-time view of organizational execution",
+      "delay": 0.4
+    },
+    {
+      "text": "Faster detection of blockers and drift",
+      "delay": 0.4
+    },
+    {
+      "text": "Alignment between leadership expectations and actual work",
+      "delay": 0.4
+    },
+    {
+      "text": "Fewer status meetings and manual check-ins",
+      "delay": 0.4
+    },
+    {
+      "text": "Higher predictability across timelines and deliverables",
+      "delay": 0.4
+    }
+  ],
+  "statPointers": [
+    {
+      "delay": 0.3,
+      "text": "Reduction in visibility conflicts",
+      "value": 70
+    },
+    {
+      "delay": 0.3,
+      "text": "Faster onboarding with structured role mapping",
+      "value": 50
+    },
+    {
+      "delay": 0.3,
+      "text": "Clean access hygiene across teams",
+      "value": 100
+    },
+    {
+      "delay": 0.3,
+      "text": "Better alignment of ownership and accountability",
+      "value": 2,
+      "suffix": "x"
+    }
+  ]
+}

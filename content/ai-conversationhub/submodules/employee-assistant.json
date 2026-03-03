@@ -1,0 +1,134 @@
+{
+  "heroSection": {
+    "heading": "Give every employee an AI assistant that simplifies updates, clarifies work, and keeps",
+    "gradientHeading": " execution moving.",
+    "description": "Efforti's AI Employee Assistant helps employees respond to check-ins, surface blockers, share clear updates, understand priorities, and stay aligned -- all without switching tools or wasting time on admin work.",
+    "centerImage": "/images/features/ai-conversationhub/AI Employee Assistant/Hero(1152 \u00d7 808 px).jpg",
+    "leftImage": "/images/features/ai-conversationhub/AI Employee Assistant/Hero(560 \u00d7 770 px)-01.jpg",
+    "rightImage": "/images/features/ai-conversationhub/AI Employee Assistant/Hero(560 \u00d7 770 px)-02.jpg",
+    "extremeLeftImage": "/images/features/ai-conversationhub/AI Employee Assistant/Hero(716 \u00d7 1056 px)-01.jpg",
+    "extremeRightImage": "/images/features/ai-conversationhub/AI Employee Assistant/Hero(716 \u00d7 1056 px)-02.jpg"
+  },
+  "problemSection": {
+    "heading": "Employees want to focus on work -- but updates, clarity, and follow-through",
+    "gradientHeading": "slow them down.",
+    "problemPointers": [
+      "Employees struggle to write structured, leadership-ready updates",
+      "Follow-ups get lost in long chat threads",
+      "Blockers aren't escalated early because teams don't know what qualifies",
+      "Expectations and priorities are unclear",
+      "Admin tasks steal time from actual execution"
+    ]
+  },
+  "whoExperiences": [
+    {
+      "title": "Individial Contributors",
+      "description": "Individual contributors juggling multiple tasks",
+      "image": "/images/persona/4.png"
+    },
+    {
+      "title": "Team Leads",
+      "description": "Team leads needing better clarity from their teams",
+      "image": "/images/persona/1.png"
+    },
+    {
+      "title": "Project Managers",
+      "description": "PMs receiving inconsistent or incomplete updates",
+      "image": "/images/persona/3.png"
+    }
+  ],
+  "solutions": [
+    {
+      "title": "AI-Guided Update Creation",
+      "desc": "Employees write in natural language \u2192 Efforti structures the update into: Progress Blockers Timeline Ownership Next steps",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/01.jpg",
+      "imageDark": "/images/operational-signal/01.jpg"
+    },
+    {
+      "title": "Blocker Clarification Prompts",
+      "desc": "Efforti helps employees clearly articulate blockers and escalate them early.",
+      "borderImage": "/images/ns-img-521.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-103%] md:-left-[79%] size-[800px] md:size-[1000px] -z-10 rotate-[255deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/02.jpg",
+      "imageDark": "/images/operational-signal/02.jpg"
+    },
+    {
+      "title": "Priority Interpretation",
+      "desc": "Employees can ask: \u201cWhat should I focus on today?\u201d \u201cIs this a priority right now?\u201d Efforti references leadership-defined priorities to guide them.",
+      "borderImage": "/images/ns-img-522.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-107%] md:-left-[88%] size-[800px] md:size-[1000px] -z-10 rotate-[240deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/03.jpg",
+      "imageDark": "/images/operational-signal/03.jpg"
+    },
+    {
+      "title": "Smart Follow-Through Helper",
+      "desc": "Efforti reminds employees of pending actions or unclosed loops.",
+      "borderImage": "/images/ns-img-501.png",
+      "borderClass": "absolute pointer-events-none top-[-143%] md:-top-[117%] left-[-72%] md:-left-[37%] size-[1000px] -z-10 rotate-[245deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/04.jpg",
+      "imageDark": "/images/operational-signal/04.jpg"
+    },
+    {
+      "title": "Knowledge Assistance for Context",
+      "desc": "Employees ask: \u201cWhat was the last update on this task?\u201d \u201cWho is leading this part?\u201d \u201cIs this blocked?\u201d Efforti pulls context instantly.",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/05.jpg",
+      "imageDark": "/images/operational-signal/05.jpg"
+    }
+  ],
+  "howWorks": [
+    "Check-in prompts",
+    "Conversation-Based Check-Ins",
+    "Smart Follow-Ups",
+    "Gap Analysis",
+    "Priority definitions"
+  ],
+  "outcomesPointers": [
+    {
+      "text": "A reliable, real-time view of organizational execution",
+      "delay": 0.4
+    },
+    {
+      "text": "Faster detection of blockers and drift",
+      "delay": 0.4
+    },
+    {
+      "text": "Alignment between leadership expectations and actual work",
+      "delay": 0.4
+    },
+    {
+      "text": "Fewer status meetings and manual check-ins",
+      "delay": 0.4
+    },
+    {
+      "text": "Higher predictability across timelines and deliverables",
+      "delay": 0.4
+    }
+  ],
+  "statPointers": [
+    {
+      "delay": 0.3,
+      "text": "Reduction in visibility conflicts",
+      "value": 70
+    },
+    {
+      "delay": 0.3,
+      "text": "Faster onboarding with structured role mapping",
+      "value": 50
+    },
+    {
+      "delay": 0.3,
+      "text": "Clean access hygiene across teams",
+      "value": 100
+    },
+    {
+      "delay": 0.3,
+      "text": "Better alignment of ownership and accountability",
+      "value": 2,
+      "suffix": "x"
+    }
+  ]
+}

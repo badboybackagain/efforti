@@ -1,0 +1,130 @@
+{
+  "hero": {
+    "pillText": "Access Control",
+    "heading": "Structured Visibility and Secure Access for",
+    "gradientHeading": "High-Velocity Teams",
+    "description": "Efforti's AccessControl system ensures the right people see the right work at the right time. Built with leadership-grade role-based access control, it organizes organizational roles and responsibilities, safeguards sensitive information, and delivers clarity without complexity.",
+    "ctaText": "Book Demo",
+    "ctaRoute": "/contact/book-demo",
+    "rightImage": "/images/features/features-hero/accesscontrol.jpg"
+  },
+  "features": {
+    "items": [
+      {
+        "title": "Org Chart Setup",
+        "image": "/images/features/accesscontrol/chart-setup.jpg",
+        "description": "Define hierarchy and reporting relationships",
+        "route": "/features/accesscontrol/org-chart-setup"
+      },
+      {
+        "title": "Role Controls",
+        "image": "/images/features/accesscontrol/role-controls.jpg",
+        "description": "Create and manage roles aligned with operational realities",
+        "route": "/features/accesscontrol/role-controls"
+      },
+      {
+        "title": "Admin Console",
+        "image": "/images/features/accesscontrol/admin-console.jpg",
+        "description": "Centralized control panel for permissions and configuration",
+        "route": "/features/accesscontrol/admin-console"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How AccessControl Creates Clean, Secure",
+    "gradientHeading": "Organizational Alignment",
+    "description": "Built to support ambitious founders, agile teams, and visionary entrepreneurs. We turn ideas into strategic, user-first digital products.",
+    "steps": [
+      {
+        "title": "Map Organizational Structure",
+        "description": "Define hierarchy, reporting lines, and leadership layers.",
+        "icon": "/svg/steps/structure.svg"
+      },
+      {
+        "title": "Assign Roles & Responsibilities",
+        "description": "Efforti structures visibility based on real-world ownership.",
+        "icon": "/svg/steps/responsibility.svg"
+      },
+      {
+        "title": "Configure Access Rules",
+        "description": "The Admin Console applies role-based access control automatically.",
+        "icon": "/svg/steps/rules.svg"
+      },
+      {
+        "title": "Enforce Secure Visibility",
+        "description": "Teams see only what they need. Leaders gain clarity without exposing sensitive layers.",
+        "icon": "/svg/steps/visualize.svg"
+      },
+      {
+        "title": "Adaptive Governance",
+        "description": "Access adjusts dynamically as teams and responsibilities evolve.",
+        "icon": "/svg/steps/governance.svg"
+      }
+    ]
+  },
+  "useCases": {
+    "heading": "Access Designed for",
+    "gradientHeading": " Leadership Precision",
+    "description": "Efforti AccessControl aligns people, ownership, and visibility across fast-growing teams.",
+    "people": [
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "CEO / Founder",
+        "desc": "Gain visibility into teams without breaking boundaries; governance aligns cleanly with strategic priorities."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Jordan Rivera",
+        "position": "Senior Manager / HOD",
+        "desc": "Access relevant team data without overexposure--ideal for cross-functional coordination."
+      },
+      {
+        "image": "/images/peoplevector/female.png",
+        "name": "Taylor Chen",
+        "position": "Project Manager / Delivery Lead",
+        "desc": "Gain role-based access to sprints, workflows, and deliverables without entering leadership layers."
+      },
+      {
+        "image": "/images/peoplevector/manager.png",
+        "name": "Mike Chen",
+        "position": "Operations Lead / PMO",
+        "desc": "Manage organization-wide access from a unified admin console; maintain audit-ready governance."
+      },
+      {
+        "image": "/images/peoplevector/ceo.png",
+        "name": "Alexandra Pierce",
+        "position": "Team Members",
+        "desc": "See only what they need, eliminating confusion around roles and responsibilities."
+      }
+    ]
+  },
+  "dashboard": {
+    "heading": "Secure. Structured. Leadership-Friendly ",
+    "gradientHeading": "Visibility.",
+    "description": "AccessControl ensures organizational clarity without bureaucracy.",
+    "statPointers": [
+      {
+        "delay": 0.3,
+        "text": "Reduction in visibility conflicts",
+        "value": 70
+      },
+      {
+        "delay": 0.3,
+        "text": "Faster onboarding with structured role mapping",
+        "value": 50
+      },
+      {
+        "delay": 0.3,
+        "text": "Clean access hygiene across teams",
+        "value": 100
+      },
+      {
+        "delay": 0.3,
+        "text": "Better alignment of ownership and accountability",
+        "value": 2,
+        "suffix": "x"
+      }
+    ]
+  }
+}

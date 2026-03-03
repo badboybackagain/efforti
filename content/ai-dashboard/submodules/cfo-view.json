@@ -1,0 +1,135 @@
+{
+  "heroSection": {
+    "heading": "A financial lens on execution, efficiency, and",
+    "gradientHeading": " organizational effort.",
+    "description": "CFO View gives finance leaders real visibility into how team effort, alignment, and execution patterns impact costs, productivity, and delivery timelines. It brings financial clarity directly into operational execution.",
+    "microDescription": "A finance-centric dashboard that connects execution health with cost exposure, efficiency trends, and delivery reliability -- helping CFOs make smarter investment and resourcing decisions.",
+    "centerImage": "/images/features/ai-dashboard/CFO View/Hero(1152 \u00d7 808 px).jpg",
+    "leftImage": "/images/features/ai-dashboard/CFO View/Hero(560 \u00d7 770 px)-01.jpg",
+    "rightImage": "/images/features/ai-dashboard/CFO View/Hero(560 \u00d7 770 px)-02.jpg",
+    "extremeLeftImage": "/images/features/ai-dashboard/CFO View/Hero(716 \u00d7 1056 px)-01.jpg",
+    "extremeRightImage": "/images/features/ai-dashboard/CFO View/Hero(716 \u00d7 1056 px)-02.jpg"
+  },
+  "problemSection": {
+    "heading": "CFOs feel the impact of execution -- but rarely see its",
+    "gradientHeading": "root causes.",
+    "problemPointers": [
+      "Delivery delays increase cost, but root causes stay invisible",
+      "Limited visibility into where inefficiencies originate",
+      "Effort misallocation leads to budget overruns and wasted resources",
+      "Leaders struggle to quantify real productivity drag",
+      "Finance relies on delayed or incomplete operational reports"
+    ]
+  },
+  "whoExperiences": [
+    {
+      "title": "CFOs",
+      "description": "CFOs monitoring cost leakage and operational efficiency",
+      "image": "/images/persona/3.png"
+    },
+    {
+      "title": "Senior Managers",
+      "description": "Finance Leaders responsible for accurate budgets and ROI",
+      "image": "/images/persona/1.png"
+    },
+    {
+      "title": "Founders",
+      "description": "Founders balancing delivery velocity with financial discipline",
+      "image": "/images/persona/4.png"
+    }
+  ],
+  "solutions": [
+    {
+      "title": "Cost-Risk Indicators",
+      "desc": "Highlights where blockers, drift, or misalignment may lead to delivery overruns or resource inefficiency.",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/01.jpg",
+      "imageDark": "/images/operational-signal/01.jpg"
+    },
+    {
+      "title": "Efficiency Trend Signals",
+      "desc": "Tracks execution velocity, clarity, and blocker frequency to uncover operational inefficiency patterns.",
+      "borderImage": "/images/ns-img-521.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-103%] md:-left-[79%] size-[800px] md:size-[1000px] -z-10 rotate-[255deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/02.jpg",
+      "imageDark": "/images/operational-signal/02.jpg"
+    },
+    {
+      "title": "Effort-to-Outcome Clarity",
+      "desc": "Shows whether team effort is producing high-value results or being spent on low-impact work.",
+      "borderImage": "/images/ns-img-522.png",
+      "borderClass": "absolute pointer-events-none top-[-127%] md:-top-[130%] left-[-107%] md:-left-[88%] size-[800px] md:size-[1000px] -z-10 rotate-[240deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/03.jpg",
+      "imageDark": "/images/operational-signal/03.jpg"
+    },
+    {
+      "title": "Financial Exposure Insights",
+      "desc": "Identifies teams or projects at risk of slipping due to hidden execution issues \u2014 enabling early correction.",
+      "borderImage": "/images/ns-img-501.png",
+      "borderClass": "absolute pointer-events-none top-[-143%] md:-top-[117%] left-[-72%] md:-left-[37%] size-[1000px] -z-10 rotate-[245deg] opacity-50 select-none",
+      "imageLight": "/images/operational-signal/04.jpg",
+      "imageDark": "/images/operational-signal/04.jpg"
+    },
+    {
+      "title": "Delivery Reliability View",
+      "desc": "Connects execution consistency with cost predictability, helping CFOs forecast the financial impact of operational friction.",
+      "borderImage": "/images/ns-img-520.png",
+      "borderClass": "absolute pointer-events-none top-[-62%] md:-top-[85%] left-[-48%] md:-left-[68%] -z-10 rotate-[312deg] opacity-50 md:size-[800px] size-[500px] select-none",
+      "imageLight": "/images/operational-signal/05.jpg",
+      "imageDark": "/images/operational-signal/05.jpg"
+    }
+  ],
+  "howWorks": [
+    "Blocker Radar",
+    "Daily Pulse",
+    "Alignment Radar",
+    "Value Tracker",
+    "WorkEngine signals"
+  ],
+  "outcomesPointers": [
+    {
+      "text": "A reliable, real-time view of organizational execution",
+      "delay": 0.4
+    },
+    {
+      "text": "Faster detection of blockers and drift",
+      "delay": 0.4
+    },
+    {
+      "text": "Alignment between leadership expectations and actual work",
+      "delay": 0.4
+    },
+    {
+      "text": "Fewer status meetings and manual check-ins",
+      "delay": 0.4
+    },
+    {
+      "text": "Higher predictability across timelines and deliverables",
+      "delay": 0.4
+    }
+  ],
+  "statPointers": [
+    {
+      "delay": 0.3,
+      "text": "Reduction in visibility conflicts",
+      "value": 70
+    },
+    {
+      "delay": 0.3,
+      "text": "Faster onboarding with structured role mapping",
+      "value": 50
+    },
+    {
+      "delay": 0.3,
+      "text": "Clean access hygiene across teams",
+      "value": 100
+    },
+    {
+      "delay": 0.3,
+      "text": "Better alignment of ownership and accountability",
+      "value": 2,
+      "suffix": "x"
+    }
+  ]
+}
